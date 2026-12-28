@@ -1,0 +1,1 @@
+move_speed /= dash_speed;
